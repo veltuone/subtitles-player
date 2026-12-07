@@ -32,7 +32,7 @@
 
 ## 더 궁금하다면
 
-- 소개와 사용 방법: https://veltuone.com/jamak/
+- 소개와 사용 방법: https://veltuone.com/ko/subtitles-player/
 - 문의: contact@veltuone.com — 편하게 메일 주세요.
 
 ---
@@ -71,7 +71,7 @@ Go to **System Settings → Privacy & Security** and click **Open Anyway** near 
 
 ## Questions?
 
-- About and how to use: https://veltuone.com/en/jamak/
+- About and how to use: https://veltuone.com/subtitles-player/
 - Contact: contact@veltuone.com — we're happy to help.
 
 © Veltuone Inc.
