@@ -14,9 +14,9 @@
 |---|---|
 | 맥 (Mac) | [**맥용 내려받기**](https://github.com/veltuone/subtitles-player/releases/latest/download/SubtitlesPlayer-mac.zip) |
 | 윈도우 (Windows) | 준비 중 |
-| 안드로이드 (휴대폰) | Google Play 출시 예정 |
+| 안드로이드 (휴대폰) | [**Google Play에서 받기**](https://play.google.com/store/apps/details?id=com.veltuone.jamak) |
 
-지금은 맥용 프로그램만 받을 수 있습니다. 윈도우용은 준비 중이고, 안드로이드 앱은 곧 구글 플레이에 나옵니다.
+맥용 프로그램과 안드로이드 앱을 받을 수 있습니다. 윈도우용은 준비 중입니다.
 
 ## 맥에 설치하기 (처음 한 번만)
 
@@ -65,9 +65,9 @@ Your video file stays on your device — only the **sound** is sent to the serve
 |---|---|
 | Mac | [**Download for Mac**](https://github.com/veltuone/subtitles-player/releases/latest/download/SubtitlesPlayer-mac.zip) |
 | Windows | Coming soon |
-| Android phone | Coming soon to Google Play |
+| Android phone | [**Get it on Google Play**](https://play.google.com/store/apps/details?id=com.veltuone.jamak) |
 
-Right now only the Mac app is available. Windows is in preparation, and the Android app is on its way to Google Play.
+The Mac app and the Android app are available now. Windows is in preparation.
 
 ## Installing on a Mac (once)
 
