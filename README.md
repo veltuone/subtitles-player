@@ -37,8 +37,8 @@
 ## 구글 로그인, 왜 필요할까요?
 
 - **로그인 없이(게스트)** — 내 기기에 있는 영상을 자막과 함께 재생하는 것만 됩니다.
-- **구글 로그인 후** — AI 자막 만들기, 무료 10분 체험 받기, 이용 시간 충전과 사용이 됩니다.
-- 무료 10분은 **계정당 평생 1회**, **받은 날부터 7일** 유효하며, 프로그램의 **설정(톱니바퀴) → 계정**에서 직접 받아야 합니다(로그인만으로는 자동 지급되지 않습니다). 컴퓨터용 프로그램에서는 광고 없이 받고, 안드로이드 앱에서는 광고를 한 번 끝까지 본 뒤 받습니다.
+- **구글 로그인 후** — AI 자막 만들기, 이용 시간 충전과 사용이 됩니다.
+- 무료 체험 10분은 **안드로이드 앱에서만** 받을 수 있습니다(구글 로그인 뒤 광고를 한 번 끝까지 보면 계정당 평생 1회, 받은 날부터 7일 유효). 컴퓨터용 프로그램에서는 무료 체험을 제공하지 않습니다.
 - 휴대폰 앱에서 충전한 이용 시간은 **같은 구글 계정으로** 로그인하면 컴퓨터 프로그램에서도 그대로 쓸 수 있습니다.
 
 ## 휴대폰과 컴퓨터 연결
@@ -88,8 +88,8 @@ Go to **System Settings → Privacy & Security** and click **Open Anyway** near 
 ## Why sign in with Google?
 
 - **Without signing in (guest)** — you can play videos already on your device, with subtitles.
-- **After signing in with Google** — you can make AI subtitles, get the free 10-minute trial, and buy and use usage time.
-- The free 10 minutes is **once per account for life**, valid for **7 days from the day you claim it**, and you claim it yourself in **Settings (gear icon) → Account**; signing in alone doesn't grant it. In the computer app you get it without an ad; in the Android app you get it after watching one ad to the end.
+- **After signing in with Google** — you can make AI subtitles, and buy and use usage time.
+- The free 10-minute trial is available **only in the Android app** (after signing in with Google and watching one ad to the end; once per account for life, valid for 7 days from the day you claim it). The computer app does not offer a free trial.
 - With the **same Google account**, the time you bought in the phone app also works in the computer app.
 
 ## Phone and computer
